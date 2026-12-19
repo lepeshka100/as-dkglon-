@@ -1,0 +1,18 @@
+{
+	"schemaVersion": 1,
+	"id": "chunk-optimizer",
+	"version": "${version}",
+	"name": "Chunk-optimizer",
+	"description": "Chunk-optimizer client mod. Menu: /chunkopt",
+	"authors": ["you"],
+	"license": "CC0-1.0",
+	"icon": "assets/chunk-optimizer/icon.png",
+	"environment": "client",
+	"entrypoints": { "client": ["com.example.chunkoptimizer.ChunkOptimizerMod"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
